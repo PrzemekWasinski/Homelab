@@ -26,8 +26,6 @@ Hardware list:
 
 I deployed OPNSense on an old Dell Optiplex 3050 which seperates my homelab from my home ISP network, allowing me to experiment without taking my whole house offline. I use a HP ProCurve 1810G 24 Port Managed Switch which I got for free from my job and I use a TP-Link Deco S7 as my wireless access point so I can connect to devices such as my [Satellite Ground Station](https://github.com/PrzemekWasinski/SatelliteGroundStation) which is in my garden. The monitor is being used to display Grafana which monitors all of my servers.
 
-I am soon planning to deploy DNS server to reach servers by name and seperate different servers and devices on different VLANs.
-
 ## Projects
 
 <img width="800" height="600" alt="579464832-a198839a-fb1a-482e-b815-5f78d26b1f78" src="https://github.com/user-attachments/assets/c4fa335c-7230-4463-81e0-0a0307f7f880" />

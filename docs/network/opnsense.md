@@ -12,22 +12,18 @@
 
 ## IP Table
 
-10.0.0.1 - 10.0.0.20: Network devices
-10.0.0.21 - 10.0.0.99: Proxmox nodes, CTs and VMs
-10.0.0.100 - 10.0.0.149: Servers
-10.0.0.150 - 10.0.0.199: DHCP
+10.0.0.255 - Network devices
+10.0.10.255 - End devices
+10.0.20.2 - 10.0.20.99 - Servers
+10.0.20.100 - 10.0.20.254 - VMs & CTs
 
 | Hostname      | IPv4 Address  |
 | opnsense      | 10.0.0.1      |
-| hp1810        | 10.0.0.2      |
-| deco-s7       | 10.0.0.3      |
-| nas           | 10.0.0.21     |
-| immich        | 10.0.0.22     |
-| tailscale     | 10.0.0.23     |
-| test          | 10.0.0.24     |
-| bitwarden     | 10.0.0.25     |
-| plane-tracker | 10.0.0.26     |
-| pve           | 10.0.0.99     |
-| fr24-feeder   | 10.0.0.100    |
-| ground-station| 10.0.0.101    |
-| prometheus    | 10.0.0.102    |
+| deco-s7       | 10.0.10.2     | 
+| prometheus    | 10.0.20.3     |
+| fr24-feeder   | 10.0.20.4     |
+| nas           | 10.0.20.100   |
+| immich        | 10.0.20.101   |
+| tailscale     | 10.0.20.102   |
+| rustdesk      | 10.0.20.103   |
+| plane-tracker | 10.0.20.105   | 
